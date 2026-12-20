@@ -119,10 +119,10 @@ body.clean{background:#fff}.clean .sheet{box-shadow:none;outline:none;background
 </main>
 <script>
 var stories=[
-["ChatGPT Voice Can Now See","Announced Dec 18","OpenAI's GPT-Live-1.2 brings live video, screen sharing and 15 new voices to ChatGPT voice.","Show ChatGPT your product, your screen or your workspace and talk it through out loud — faster captions, faster feedback, less typing."],
-["Gemini Helium Is Rolling Out","Announced Dec 18","Google's new Gemini Helium model is rolling out across the Gemini app, API and AI Mode.","Another strong, lower-cost brain for brainstorming content batches and product ideas — try it on your next week's post list."],
 ["Claude Now Takes Dictation Almost Anywhere","Announced Dec 17","Claude added quick-write dictation in almost any app, dictation in 60 languages, and live spoken translation on phones.","Talk your posts, emails and product descriptions instead of typing them — your real voice, cleaned up."],
-["Meta's Muse Video 2 Makes 30-Second Clips","Announced Dec 16","Meta launched Muse Video 2 for clips up to 30 seconds with sound, plus Muse Image 2 with keyframe edits.","Short promo clips for Facebook and Instagram are getting easier to make — one product, one clip, one post."]];
+["Seedance 2.6 Goes Live on Invideo","Announced Dec 18","Seedance 2.6 is live on Invideo with up to 4K generation, shot extension, references and video editing.","Longer, sharper product clips from one idea — extend the shot instead of starting over."],
+["Lovable Can Now Build Phone Apps","Announced Dec 17","Lovable builds native iOS and Android apps from chat and prepares app store submission.","That app idea in your notebook just got a shorter road — describe it, build it, test it."],
+["Google's Lyria 4 Makes the Music","Announced Dec 15","Lyria 4 plans a song outline, builds around your recordings and edits single sections in Flow Music and the Gemini API.","Original background music for your videos, made to fit your clip instead of the other way around."]];
 document.getElementById('news').innerHTML=stories.map(function(s,i){return '<article class="story"><div class="no">No. '+(i+1)+' · '+s[1]+'</div><h3>'+s[0]+'</h3><p>'+s[2]+'</p><p class="means"><b>What this means for your business</b><br>'+s[3]+'</p></article>'}).join('');
 var line=stories.map(function(s){return s[0]}).join('  ✦  ')+'  ✦  Skool Work Hours Tuesday & Thursday, 6:00–7:00 PM ET  ✦  Did You Post Today?  ✦  ';
 document.getElementById('scroll').textContent=line+line;
@@ -132,5 +132,6 @@ document.getElementById('cleanBtn').onclick=function(){var c=document.body.class
 <script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(function(){}); }</script>
 <script>(function(){var deferred=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;var b=document.getElementById('gazetteInstallHint');if(b){b.style.display='flex';}});document.addEventListener('click',function(e){var t=e.target.closest('#gazetteInstallBtn');if(t&&deferred){deferred.prompt();deferred=null;var b=document.getElementById('gazetteInstallHint');if(b)b.style.display='none';}var c=e.target.closest('#gazetteInstallClose');if(c){var b2=document.getElementById('gazetteInstallHint');if(b2)b2.style.display='none';}});})();</script>
 </body>
+</html>
 </html>
 </html>
